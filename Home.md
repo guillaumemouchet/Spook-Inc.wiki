@@ -9,10 +9,10 @@
 ## Analyse
 
 - [Cahier des charges](https://github.com/guillaumemouchet/Spook-Inc/wiki/Cahier-des-charges)
-- [Maquettes]
+- [Maquettes](https://github.com/guillaumemouchet/Spook-Inc/wiki/Maquettes)
 
 ## Planification
-- [Gantt]
+- [Gantt](https://github.com/guillaumemouchet/Spook-Inc/wiki/Gantt)
 
 ## Rendu
 - [Code source on Master]
