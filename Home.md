@@ -8,7 +8,7 @@
 
 ## Analyse
 
-- [Cahier des charges]
+- [Cahier des charges](https://github.com/guillaumemouchet/Spook-Inc/wiki/Cahier-des-charges)
 - [Maquettes]
 
 ## Planification
